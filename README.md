@@ -15,3 +15,4 @@ Search ignores Turkish accents, so `yanikoglu` finds Yanıkoğlu. Press `/` to j
 - Instructors are matched by name, so two people with exactly the same name would appear as one.
 
 This is an unofficial project and is not run by Sabancı University.
+
