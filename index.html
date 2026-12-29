@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taught By</title>
+<meta name="description" content="Look up who has taught each Sabancı University FENS undergraduate course, and every course an instructor has given, term by term since 1999.">
+<meta name="theme-color" content="#1b1730">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="course">
+<a class="skip" href="#view">Skip to results</a>
+<header>
+  <a class="brand" href="#/courses">Taught By</a>
+  <nav aria-label="Search type">
+    <a id="tab-course" class="tab course" href="#/courses">Courses <span></span></a>
+    <a id="tab-person" class="tab person" href="#/instructors">Instructors <span></span></a>
+  </nav>
+</header>
+<main>
+  <form id="search" role="search">
+    <label for="q">Search courses</label>
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+  </form>
+  <div id="view" tabindex="-1"><noscript>This page needs JavaScript to search the course archive.</noscript></div>
+</main>
+<footer>
+  <p>Covers undergraduate courses of the Faculty of Engineering and Natural Sciences (FENS) only, as named in Sabancı University's public course catalog. Upcoming terms can still change.</p>
+  <p>Unofficial project, not run by the university. <span id="updated"></span></p>
+</footer>
+<script src="data/catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
