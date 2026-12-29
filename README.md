@@ -1,4 +1,4 @@
-# Taught By
+# SUSearch
 
 Search who has taught each undergraduate course in Sabancı University's Faculty of Engineering and Natural Sciences (FENS), and every course an instructor has given, term by term since Fall 1999.
 
