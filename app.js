@@ -283,8 +283,7 @@ function render() {
     tab.querySelector('span').textContent = matches[kind];
     kind === r.kind ? tab.setAttribute('aria-current', 'page') : tab.removeAttribute('aria-current');
   }
-  document.title = r.x ? `${r.x.name}${r.picked ? ', ' + r.picked.name : ''} | Taught By` : 'Taught By';
-  if (r.picked) highlight(r.picked);
+  document.title = r.x ? `${r.x.name}${r.picked ? ', ' + r.picked.name : ''} | SUSearch` : 'SUSearch';  if (r.picked) highlight(r.picked);
 
   // Same page, different selection: keep the place and bring the term list into view.
   if (r.x && r.x === before.x) {
