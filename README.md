@@ -7,7 +7,8 @@ Search who has taught each undergraduate course in Sabancı University's Faculty
 
 ## About the data
 
-### Note: EE courses previously had 2 different codes (EL and TE). The old versions are not available on the site; therefore, some courses actually have more history than shown in the site.
+### Note:
+EE courses previously had 2 different codes (EL and TE). The old versions are not available on the site; therefore, some courses actually have more history than shown in the site.
 
 - The source is the university's [public course catalog](https://suis.sabanciuniv.edu/prod/sabanci_www.p_faculty_course_catalog?coll_code=E&levl_code=UG&lang=eng&source_page=www&dept_code=&term_code=202602). It names instructors per course, not per section.
 - Only FENS undergraduate courses are included. Graduate courses and other faculties are not.
